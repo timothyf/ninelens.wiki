@@ -26,7 +26,7 @@
     </div>
   </div>
 
-  <div class="screenshot-card">
+  <div class="screenshot-card" width="24%">
     <a href="screenshots/standings.png" target="_blank"><img src="screenshots/standings.png" alt="Standings" /></a>
     <div class="screenshot-meta">
       <strong>Standings</strong>
@@ -34,7 +34,7 @@
     </div>
   </div>
 
-  <div class="screenshot-card">
+  <div class="screenshot-card" width="24%">
     <a href="screenshots/explore.png" target="_blank"><img src="screenshots/explore.png" alt="Stat Explorer" /></a>
     <div class="screenshot-meta">
       <strong>Stat Explorer</strong>
