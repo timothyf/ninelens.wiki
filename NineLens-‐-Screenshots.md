@@ -9,6 +9,12 @@
 
 ## Top Level
 
+<a href="screenshots/home.png" target="_blank"><img src="screenshots/home.png" alt="Home"  width="49%" /></a>
+<a href="screenshots/schedule.png" target="_blank"><img src="screenshots/schedule.png" alt="Schedule" width="49%" /></a>
+
+
+
+
 <div class="screenshot-grid">
   <div class="screenshot-card" width="24%">
     <a href="screenshots/home.png" target="_blank"><img src="screenshots/home.png" alt="Home" /></a>
