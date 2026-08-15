@@ -10,7 +10,7 @@
 ## Top Level
 
 <div class="screenshot-grid">
-  <div class="screenshot-card">
+  <div class="screenshot-card" width="24%">
     <a href="screenshots/home.png" target="_blank"><img src="screenshots/home.png" alt="Home" /></a>
     <div class="screenshot-meta">
       <strong>Home</strong>
@@ -18,7 +18,7 @@
     </div>
   </div>
 
-  <div class="screenshot-card">
+  <div class="screenshot-card" width="24%">
     <a href="screenshots/schedule.png" target="_blank"><img src="screenshots/schedule.png" alt="Schedule" /></a>
     <div class="screenshot-meta">
       <strong>Schedule</strong>
