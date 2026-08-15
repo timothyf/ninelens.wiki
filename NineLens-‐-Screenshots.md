@@ -1,5 +1,6 @@
 # DiamondIQ Screenshot Index
 
+`
 <style>
   .screenshot-grid {
     display: grid;
@@ -63,6 +64,7 @@
     }
   }
 </style>
+`
 
 - Date: 2026-08-15
 - Total screenshots: 42
