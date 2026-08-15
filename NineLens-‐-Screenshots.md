@@ -9,7 +9,9 @@
 
 ## Top Level
 
+<strong>Home</strong>
 <a href="screenshots/home.png" target="_blank"><img src="screenshots/home.png" alt="Home"  width="49%" valign="top" /></a>
+<strong>Home</strong>
 <a href="screenshots/schedule.png" target="_blank"><img src="screenshots/schedule.png" alt="Schedule" width="49%" valign="top" /></a>
 
 
